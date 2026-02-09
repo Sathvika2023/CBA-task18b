@@ -1,0 +1,42 @@
+.cart-container {
+  width: 300px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  background-color: #1e293b;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.quantity {
+  font-size: 32px;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.increment {
+  background-color: #22c55e;
+}
+
+.decrement {
+  background-color: #ef4444;
+}
+
+.reset {
+  background-color: #3b82f6;
+}
